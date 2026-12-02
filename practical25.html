@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Registration Form</title>
+</head>
+<body>
+
+    <h2>Validated Registration Form</h2>
+
+    <form>
+        <!-- Text field with minlength and maxlength validation -->
+        <label>Username (5 to 15 characters):</label><br>
+        <input type="text" name="username" minlength="5" maxlength="15" required><br><br>
+
+        <!-- Email field validation -->
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Number field with min and max validation -->
+        <label>Age (Between 18 and 60):</label><br>
+        <input type="number" name="age" min="18" max="60" required><br><br>
+
+        <!-- Password field with pattern validation -->
+        <label>Password (Min 6 characters, alphanumeric):</label><br>
+        <input type="password" name="password" pattern="[a-zA-Z0-9]{6,}" title="Must be at least 6 alphanumeric characters" required><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
